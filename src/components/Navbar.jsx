@@ -1,19 +1,35 @@
+import { useContext } from 'react'
 import { Link } from "react-router-dom";
+import { StarWarsAPIContext } from '../context/StarWarsAPIContext';
 
-export const Navbar = () => {
+function Navbar() {
+	const { favorites } = useContext(StarWarsAPIContext); // Lo que se exporta del provider
 
 	return (
-		<nav className="navbar navbar-light bg-light">
-			<div className="container">
-				<Link to="/">
-					<span className="navbar-brand mb-0 h1">React Boilerplate</span>
+		<nav className="swNavbar">
+			<div className="swNavbarContainer">
+				<Link to="/" className="swMain">
+					INICIO
 				</Link>
-				<div className="ml-auto">
-					<Link to="/demo">
-						<button className="btn btn-primary">Check the Context in action</button>
-					</Link>
+				<div className="swMain">
+					<div className="dropdown">
+						<a className="btn swMain dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+							FAVORITOS
+						</a>
+						<ul className="dropdown-menu swMain">
+							{favorites.map((fav, index) => (
+							<li key={index}>
+								<Link to={`/${fav.resource}/${fav.uid}`}>
+									<div className="swMain">{fav.name}</div>
+								</Link>
+							</li>
+							))}
+						</ul>
+					</div>
 				</div>
 			</div>
 		</nav>
 	);
-};
+}
+
+export default Navbar;

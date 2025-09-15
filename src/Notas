@@ -1,0 +1,11 @@
+Una card con sólo info importante por item---> Al hacer clic ir a otra vista con más info del item 
+Mirar lo del https://www.swapi.tech/api/people/?name=darth para el autocompletar
+Al hacer map hay que ponerle propiedad key
+
+result properties de la respuesta de la API
+
+añadir componentes de Loading para asegurar (con estado de Loading true o false)
+
+para la vista general filtrar por tipo (persona, planeta, nave etc) para añadir una imágen genérica, si es persona = imagenPersonaGenérica
+
+dependiendo si es del lado oscuro o del lado de la luz cambiar la interfaz (o el fondo) //No tiene nada que lo indique en la API

@@ -1,0 +1,191 @@
+@font-face {
+	font-family: 'StarWarsHollow';
+	src: url('./assets/fonts/Starjhol.ttf') format('truetype');
+	/* Las fuentes de Star Wars se añadieron de forma local, buscar más adelante si se puede importar */
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'StarWarsBold';
+	src: url('./assets/fonts/Starjedi.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+body {
+	background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapertag.com%2Fwallpaper%2Ffull%2F2%2Fe%2F3%2F146605-star-wars-star-background-1920x1080-desktop.jpg&f=1&nofb=1&ipt=64af91e73910f73479dcb5586f82b946c7bf31809dbcc46a7d2c142bc3d0ee90");
+}
+
+a {
+	text-decoration: none;
+	/*  Para quitar el subrayado de los links -SE COLOCA "a" PORQUE LO SUSTITUYE <link> */
+}
+
+.cardsContainer {
+	margin-left: 5%;
+	margin-bottom: 20px;
+	padding: 30px;
+	width: 90%;
+	color: #e6f8ff;
+	font-family: 'StarWarsBold', sans-serif;
+	text-transform: lowercase;
+
+	overflow: auto;
+	white-space: nowrap;
+	/* Estas dos líneas son para mostrarlo de forma horizontal con slider, VER SI SE PUEDE CAMBIAR FORMA DEL SLIDER*/
+
+	h1 {
+		margin-bottom: 20px;
+		letter-spacing: 2px;
+		cursor: pointer;
+	}
+
+	h1:hover {
+		color: #ffd700;
+		text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+		transition: color 0.5s;
+	}
+}
+
+.cardContent {
+	display: inline-block;
+	text-align: center;
+	margin-right: 30px;
+	width: 313px;
+	height: 400px;
+	padding: 10px;
+
+	background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(59, 138, 175, 0.267));
+	background-color: black;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 16px;
+
+	box-shadow: 0 4px 20px rgba(0, 230, 255, 0.1);
+	transition: transform 0.3s;
+}
+
+.cardImg {
+	background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fae%2F13%2Fb1%2Fae13b1d8e04641e686d8ab65f2ef3a9a.jpg&f=1&nofb=1&ipt=482f69061a05b1998253bdc20106d01f3f86f8ab54a64410407796bf4210d346");
+	background-size: cover;
+	border-radius: 16px;
+	width: 90%;
+	height: 285px;
+	margin-top: 10px;
+	margin-left: 16px;
+}
+
+.cardContent:hover {
+	transform: translateY(10px) scale(1.04);
+	box-shadow: 0 8px 28px rgba(0, 230, 255, 0.25);
+}
+
+.cardContent button {
+	margin-top: 4%;
+	padding: 8px 16px;
+	border: 1px solid rgba(0, 230, 255, 0.4);
+	background: transparent;
+	border-radius: 8px;
+	color: #e6f8ff;
+	cursor: pointer;
+
+	font-family: 'StarWarsBold', sans-serif;
+	text-transform: lowercase;
+	font-size: 18px;
+	font-weight: 550;
+
+	transition: 0.5s;
+}
+
+.cardContent button:hover {
+	background: rgba(0, 230, 255, 0.15);
+	box-shadow: 0 0 8px rgba(0, 230, 255, 0.6);
+}
+
+.detailedCardContainer {
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.detailedCardContent {
+	text-align: center;
+	margin-top: 20px;
+	width: 55%;
+	height: 80%;
+	padding: 10px;
+
+	color: #e6f8ff;
+	font-family: 'StarWarsBold', sans-serif;
+	text-transform: lowercase;
+	font-size: 2.1vw;
+
+	background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(59, 138, 175, 0.267));
+	background-color: black;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 16px;
+
+	.openingCrawl{
+		font-size: large;
+	}
+
+}
+
+.detailedCardImg {
+	background-image: url("https://imgs.search.brave.com/nWrj31lXYtkeAWD8cjZlCytK18fJEfgM5jk8PMCwYmY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzkwLzU0/LzVkLzkwNTQ1ZDE3/YWQ2MGI4ZGFkM2Ji/MjlmZDU0YTNkNDUy/LmpwZw");
+	background-size: contain;
+	background-repeat: no-repeat;
+	margin-top: 20px;
+	border-radius: 16px;
+	width: 40%;
+	height: 800px;
+}
+
+
+.cName {
+	font-family: 'StarWarsBold';
+	text-transform: lowercase;
+	color: white;
+	font-weight: 500;
+	font-size: 20px;
+	text-shadow: 0 0 6px #00e6ff;
+}
+
+.cName:hover {
+	transition: 0.5s;
+	color: #ffd700;
+	text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+}
+
+* {
+	scrollbar-width: thin;
+	scrollbar-color: #00e6ff #05060a;
+	/* OJO ESTO SOLO FUNCIONA PARA FIREFOX (BRAVE) AÑADIR MÁS ADELANTE PARA QUE SE VEA EN DEMÁS NAVEGADORES*/
+}
+
+.swNavbar {
+	background: rgba(0, 0, 0, 0.9);
+	border-bottom: 1px solid rgba(0, 230, 255, 0.3);
+}
+
+.swNavbarContainer {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 16px 20px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.swMain {
+	font-size: 30px;
+	font-weight: 700;
+	text-decoration: none;
+	color: #00e6ff;
+	text-shadow: 0 0 8px rgba(0, 230, 255, 0.6);
+	transition: 0.5s;
+}
+
+.swMain:hover {
+	color: #ffd700;
+	text-shadow: 0 0 12px rgba(255, 215, 0, 0.7);
+}
